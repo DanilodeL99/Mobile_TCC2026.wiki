@@ -4,7 +4,9 @@
 
 Apresenta a **Iperene**, empresa responsável pelo jogo Skimming. É uma página única com rolagem vertical, em que cada seção aparece em sequência.
 
-> **Inserir aqui:** print completo da tela (ou um print por seção).
+> <img width="421" height="565" alt="image" src="https://github.com/user-attachments/assets/512ad1d3-8c4c-42d4-8ee1-140d7677494d" />
+
+
 
 ## 4.2. Seções
 
