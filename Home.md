@@ -42,3 +42,20 @@ Esta Wiki documenta o desenvolvimento, a estrutura, as tecnologias e as principa
 ## 1.4. Como navegar
 
 Use o menu lateral da Wiki. As páginas seguem a ordem em que o aplicativo foi construído: primeiro a base técnica e visual, depois as telas, e por fim o banco de dados e as melhorias futuras.
+
+
+**Skimming — Wiki**
+
+- [[Home]]
+- [[Desenvolvimento e Tecnologias Utilizadas]]
+- [[Protótipo e Identidade Visual]]
+- [[Tela Empresa]]
+- [[Tela Skimming]]
+- [[Tela Livraria]]
+- [[Login e Cadastro]]
+- [[Carrinho e Compra]]
+- [[Painel Administrativo]]
+- [[Banco de Dados]]
+- [[Melhorias Futuras]]
+- [[Referências]]
+
