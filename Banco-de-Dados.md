@@ -54,8 +54,6 @@ O arquivo `firestore.rules` define quem pode ler e escrever:
 
 O papel do usuário é verificado por uma função `ehAdmin()`, que consulta o documento do usuário em `usuarios`.
 
-> As regras precisam ser **publicadas** no console do Firebase (Firestore > Regras) para valerem. Se uma operação falhar com "permissão negada", esse é o primeiro ponto a conferir.
-
 ## 10.4. Modelo de classes
 
 | Classe | Principais atributos |
