@@ -84,4 +84,4 @@ Ao tocar em um livro, abre `tela_compra.dart`, inspirada na Amazon e no Mercado 
 | Acessar o painel administrativo | Não | Sim |
 | Criar e promover usuários | Não | Sim |
 
-A loja é de todos; apenas as áreas de administração são restritas. Veja mais em [[09. Painel Administrativo]].
+A loja é de todos; apenas as áreas de administração são restritas. Veja mais em [[Painel Administrativo]].
