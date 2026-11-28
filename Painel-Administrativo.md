@@ -4,7 +4,7 @@
 
 Área restrita aos **administradores**, onde a livraria é gerenciada. Clientes não veem nem conseguem abrir essas telas.
 
-> **Inserir aqui:** prints do painel, da lista de livros, do formulário de livro e da lista de usuários.
+> <img width="422" height="554" alt="image" src="https://github.com/user-attachments/assets/83cabf43-3642-4dd8-bb24-39fce70ccb91" />
 
 ## 9.2. Papéis de usuário
 
@@ -42,4 +42,4 @@ Criar uma conta pelo Firebase Authentication normalmente faz o app **logar na co
 
 ## 9.6. Segurança
 
-A restrição não depende só da tela: as **regras do Firestore** (`firestore.rules`) também bloqueiam a escrita. Mesmo que alguém consiga abrir uma tela de administração, o banco recusa a operação se o usuário não for admin. Mais detalhes em [[10. Banco de Dados]].
+A restrição não depende só da tela: as **regras do Firestore** (`firestore.rules`) também bloqueiam a escrita. Mesmo que alguém consiga abrir uma tela de administração, o banco recusa a operação se o usuário não for admin. Mais detalhes em [[Banco de Dados]].
