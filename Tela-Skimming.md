@@ -2,9 +2,9 @@
 
 ## 5.1. Finalidade
 
-Apresenta o jogo **Skimming**: o que ele é, a história, os personagens, as fases e os recursos. A organização foi inspirada no site oficial de NIKKE.
+Apresenta o jogo **Skimming**: o que ele é, a história, os personagens, as fases e os recursos.
 
-> **Inserir aqui:** prints de cada seção (trailer, lore, personagens, fases, features).
+> <img width="428" height="560" alt="image" src="https://github.com/user-attachments/assets/5586834f-57de-4f73-b987-037da9edb215" />
 
 ## 5.2. Seções
 
@@ -15,7 +15,7 @@ Vídeo real do jogo, reproduzido pelo pacote `video_player`, dentro de uma moldu
 Texto contando a história do mundo do jogo e a ligação com a livraria online que o originou.
 
 ### Personagens
-Seção inspirada na área *Character* do site de NIKKE, adaptada ao celular:
+Seção de apresentação de personagens:
 
 - um personagem em destaque, com imagem grande;
 - lista/seletor com os demais personagens;
@@ -27,7 +27,7 @@ Os personagens **não têm classe nem grupo**: cada um mostra apenas nome, descr
 Carrossel horizontal de cards, cada um com **imagem em cima e texto embaixo**. Pequenas bolinhas indicam em qual fase o usuário está.
 
 ### Features
-Carrossel em que a feature principal aparece na frente e a próxima aparece ao lado, convidando o usuário a deslizar (efeito semelhante ao do site de NIKKE).
+Carrossel em que a feature principal aparece na frente e a próxima aparece ao lado, convidando o usuário a deslizar.
 
 ## 5.3. Como o carrossel funciona
 
