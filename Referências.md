@@ -17,10 +17,6 @@
 - Girls' Frontline 2: Exilium — site oficial. https://gf2exilium.sunborngame.com
 - Amazon e Mercado Livre — inspiração para a estrutura da loja.
 
-## Referência de formato da Wiki
-
-- Wiki do projeto Discoffe (EnzoMB41/tcc-moblie). https://github.com/EnzoMB41/tcc-moblie/wiki
-
 ## Imagens e marcas
 
 - Logos, mascote, personagens e demais imagens do Skimming, da Iperene e da Legítimo são materiais do próprio projeto.
