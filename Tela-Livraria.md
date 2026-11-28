@@ -4,7 +4,7 @@
 
 É a loja digital do cliente **Legítimo**. Ela mostra os livros cadastrados no Firestore, permite pesquisar, filtrar por categoria e abrir a tela de compra de cada livro.
 
-> **Inserir aqui:** print da Livraria (topo com pesquisa, chips de categoria e listas de livros).
+> <img width="422" height="560" alt="image" src="https://github.com/user-attachments/assets/d39c304b-939b-40d0-9561-c86728c2a4e5" />
 
 ## 6.2. Elementos da tela
 
