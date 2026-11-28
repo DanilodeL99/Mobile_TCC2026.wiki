@@ -5,7 +5,7 @@
 
 Permite juntar livros em um carrinho, finalizar a compra com cartão ou Pix e acompanhar os pedidos.
 
-> **Inserir aqui:** prints do carrinho, da finalização (cartão e Pix) e de "Meus pedidos".
+> <img width="423" height="554" alt="image" src="https://github.com/user-attachments/assets/bd7b1fc8-5b32-4c3a-983c-e21e6d17f3b1" />
 
 ## 8.2. Fluxo da compra
 
