@@ -49,7 +49,6 @@ O protótipo foi construído diretamente em Flutter, em etapas:
 5. Login e cadastro com Firebase.
 6. CRUD de livros, carrinho, compra simulada e painel administrativo.
 
-> **Inserir aqui:** prints comparando a referência (site do jogo) com a tela do app.
 
 ## 3.5. Navegação
 
