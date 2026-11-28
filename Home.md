@@ -56,6 +56,5 @@ Use o menu lateral da Wiki. As páginas seguem a ordem em que o aplicativo foi c
 - [[Carrinho e Compra]]
 - [[Painel Administrativo]]
 - [[Banco de Dados]]
-- [[Melhorias Futuras]]
 - [[Referências]]
 
