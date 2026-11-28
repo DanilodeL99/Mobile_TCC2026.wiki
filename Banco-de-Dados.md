@@ -41,7 +41,7 @@ O projeto começou pensando em MySQL, que exigiria uma API intermediária entre 
 }
 ```
 
-## 10.3. Regras de segurança (resumo)
+## 10.3. Regras de segurança
 
 O arquivo `firestore.rules` define quem pode ler e escrever:
 
@@ -56,7 +56,7 @@ O papel do usuário é verificado por uma função `ehAdmin()`, que consulta o d
 
 > As regras precisam ser **publicadas** no console do Firebase (Firestore > Regras) para valerem. Se uma operação falhar com "permissão negada", esse é o primeiro ponto a conferir.
 
-## 10.4. Modelo de classes (resumo)
+## 10.4. Modelo de classes
 
 | Classe | Principais atributos |
 |---|---|
